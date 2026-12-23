@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @zoedespature
 - 👀 I’m interested in back-end development
 - 🌱 I’m currently learning golang
-- 📫 How to reach me zoe.despature (at) gmail.com
 - 👩‍💻 Check out my website: [zoedespature.com](zoedespature.com)
 
 <!---
